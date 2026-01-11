@@ -16,7 +16,8 @@ public class MainActivity extends AppCompatActivity {
     Button btnGetWeather;
     TextView weatherResult;
 
-    private final String API_KEY = "9f09f5240195b6c075124104cfa08542";
+    //API KEY removed for privacy before commiting to github
+    private final String API_KEY = "YOUR API KEY";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
